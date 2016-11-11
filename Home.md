@@ -10,8 +10,8 @@ Technologie:
 
 ## Do zrobienia:
 1. Oprawa graficzna
-* Proste tła geometryczne
-* Projekt assetów Bad Playera (wrogi statek) i małych statków bossa
+*Proste tła geometryczne
+*Projekt assetów Bad Playera (wrogi statek) i małych statków bossa
 * 
 
 2
