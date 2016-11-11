@@ -9,29 +9,32 @@ Technologie:
 
 ## Do zrobienia:
 
-Oprawa graficzna
+Oprawa graficzna:
 - Proste tła geometryczne
 - Projekt assetów Bad Playera (wrogi statek) i małych statków bossa
-* 
+- Design naszego statku bossa
+- Design pojedynczych elementów pancerza i broni
 
-2
-2. highscore
-3. logowanie
-4. perspektywa bossa
-5. AI statku (badPlayer)
-6. pasek postepu
-7. generowanie wrogow
-8. design/mechanika bossa
-9. sterowanie myszka
-10. warunek przegranej/wygranej
-11. player na ekranie zawsze
-12. przesuwanie widoku
-13. waluta
-14. ulepszenia
-15. UI
-16. Menu
-17. generowanie randomowego nicku badPlayer
-18. zapis
-19. projekt mapy
-20. wybor etapow
-21. lista skilli
+Bad Player:
+- Zaprogramowanie sztucznej inteligencji
+- Generowanie losowego nicku
+
+UI:
+- Logowanie (?)
+- Menu wyboru levelu (dajmy na to, że będą trzy i każdy będzie miał bardziej zaawansowanego bad playera)
+- Na ekranie domyślnie widoczny Bad Player
+- Score wyświetlany gdzieś na ekranie i potem sumowany jako highscore
+- Pasek postępu na dole (możliwość przeskoczenia do widoku bossa)
+- Przesuwanie widoku po pasku i ustawianie rzeczy daleko przed bad playerem (?)
+
+Gameplay:
+- Sterowanie myszką/dotykiem
+- Warunki przegranej (zniszczenie statku bossa przez badplayera)
+- Warunki wygranej (zniszczenie statku Bad Playera)
+- Gracz ustawia na ekranie elementy mające na celu zniszczyć Bad Playera; dodatkowo wysyła jednostki z głównego statku bossa
+- Zaprogramowanie funkcji generowania wrogich, małych statków
+- Gdy Bad Player dostanie się do statku bossa widok przełącza się na widok bossa (ulepszanie broni, strzelanie itd.)
+
+Użytkowe:
+- Waluta (złom) wydawana na ulepszenia i wypadająca podczas uszkadzania statku Bad Playera
+- Zapis do pamięci przeglądarki?
