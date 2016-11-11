@@ -1,14 +1,20 @@
-Welcome to the horsemen wiki!
+Retoosh (web) (taka nazwa bo to „shooter” od tyłu, mniej więcej :p)
 
-JAVASCRIPT 
-gra 2d
-web gl
+Retoosh jest grą gatunku shoot’em up, ale gatunek ten znacznie urozmaicającą. W tytule tym nie wcielamy się jak zazwyczaj w bohatera kosmicznego statku, pokonującego kolejne fale wrogów tak, aby finalnie wziąć udział w starciu z bossem. W Retoosh tym bossem jesteśmy my. Rozgrywka polega więc na utrudnianiu bohaterskim statkom dotarcia do naszej lokacji, a wreszcie uniemożliwieniu im zniszczenia naszej jednostki.
 
-odwrocony shmup ??
 
-Story:
+Technologie:
+- JavaScript (Construct 2?)
+- Gra 2D
+- Wykorzystanie WebGL
 
-1. assety
+## Do zrobienia:
+1. Oprawa graficzna
+* Proste tła geometryczne
+* Projekt assetów Bad Playera (wrogi statek) i małych statków bossa
+* 
+
+2
 2. highscore
 3. logowanie
 4. perspektywa bossa
