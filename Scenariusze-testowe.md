@@ -1,0 +1,1 @@
+1. Sprawdzenie gry
